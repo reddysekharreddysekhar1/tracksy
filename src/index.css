@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #0f172a;
+    @apply transition-colors duration-300 font-sans antialiased selection:bg-indigo-500/30 selection:text-indigo-400;
+  }
+}
+
+/* Bento Grid Neumorphic & Shadow Utilities */
+.neu-flat {
+  background: #f8fafc;
+  box-shadow: 8px 8px 18px #cbd5e1, -8px -8px 18px #ffffff;
+  border-radius: 2rem;
+}
+
+.dark .neu-flat {
+  background: #0f172a;
+  box-shadow: 8px 8px 16px #070b14, -8px -8px 16px #172340;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 2rem;
+}
+
+.neu-pressed {
+  background: #f1f5f9;
+  box-shadow: inset 4px 4px 8px #cbd5e1, inset -4px -4px 8px #ffffff;
+  border-radius: 1.25rem;
+}
+
+.dark .neu-pressed {
+  background: #0f172a;
+  box-shadow: inset 4px 4px 8px #070b14, inset -4px -4px 8px #172340;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 1.25rem;
+}
+
+.neu-button {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  box-shadow: 6px 6px 12px #cbd5e1, -6px -6px 12px #ffffff;
+  transition: all 0.2s ease-in-out;
+  border-radius: 1rem;
+}
+
+.neu-button:hover {
+  box-shadow: 4px 4px 10px #cbd5e1, -4px -4px 10px #ffffff;
+  transform: translateY(-1px);
+}
+
+.neu-button:active {
+  box-shadow: inset 3px 3px 6px #cbd5e1, inset -3px -3px 6px #ffffff;
+  transform: translateY(1px);
+}
+
+.dark .neu-button {
+  background: #0f172a;
+  box-shadow: 6px 6px 12px #070b14, -6px -6px 12px #172340;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+}
+
+.dark .neu-button:hover {
+  box-shadow: 4px 4px 10px #070b14, -3px -3px 8px #172340;
+  color: #818cf8;
+  transform: translateY(-1px);
+}
+
+.dark .neu-button:active {
+  box-shadow: inset 3px 3px 6px #070b14, inset -3px -3px 6px #172340;
+  transform: translateY(1px);
+}
+
+.neu-pill {
+  background: #f1f5f9;
+  box-shadow: 4px 4px 10px #cbd5e1, -4px -4px 10px #ffffff;
+  border-radius: 9999px;
+}
+
+.dark .neu-pill {
+  background: #0f172a;
+  box-shadow: 4px 4px 10px #070b14, -4px -4px 10px #172340;
+  border-radius: 9999px;
+}
+
+.neu-pill-active {
+  background: #4f46e5;
+  background-image: linear-gradient(135deg, #6366f1, #4f46e5);
+  box-shadow: 0 10px 20px -5px rgba(79, 70, 229, 0.4), inset 1px 1px 2px rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  border-radius: 1rem;
+}
+
+/* Bento Card Style */
+.bento-card {
+  border-radius: 2rem;
+  padding: 1.5rem;
+  background-color: #0f172a;
+  box-shadow: 8px 8px 16px #070b14, -8px -8px 16px #172340;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Liquid Animated Glow Gradient */
+.liquid-glow {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(168, 85, 247, 0.25), rgba(236, 72, 153, 0.25));
+  background-size: 200% 200%;
+  animation: liquidGradient 8s ease infinite;
+}
+
+@keyframes liquidGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Liquid Blob pulse */
+@keyframes floatBlob {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(15px, -20px) scale(1.05); }
+  66% { transform: translate(-10px, 15px) scale(0.95); }
+}
+
+.animate-blob {
+  animation: floatBlob 10s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}
+
+
